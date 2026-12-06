@@ -58,12 +58,6 @@ The login screen displays the demo credentials (`demo1234` / `123456`).
 
 Watch our winning final-day presentation and pitch from the ShriTeq hackathon on [YouTube](https://www.youtube.com/live/LGFVDkK_wTc?si=JxyeFbUaWO9nvIlh&t=8063).
 
-## Related projects
-
-- [VVS-Ballers-RoboCup](https://github.com/Kushal-Sachdeva78/VVS-Ballers-RoboCup): autonomous RoboCupJunior Soccer robots (9th place, RoboCup 2026)
-- [RFID](https://github.com/Kushal-Sachdeva78/RFID): RFID attendance system prototype for Vasant Valley School
-- [PQ-Identity-Prototype](https://github.com/Kushal-Sachdeva78/PQ-Identity-Prototype): post-quantum digital identity prototype (IEEE Access)
-
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
